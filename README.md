@@ -202,14 +202,14 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
       <td> SKY </td>
       <td> in preparation </td>
     <td>yes</td>
-    <td><b>49.9</b></td>
-    <td><b>59.8</b></td>
+    <td>49.9</td>
+    <td>59.8</td>
     <td>0.212</td>
     <td><b>57.8</b></td>
          <td>64.0</td>
      <td>0.334</td>
-    <td><b>42.0</b></td>
-    <td><b>55.7</b></td>
+    <td>42.0</td>
+    <td>55.7</td>
      <td>0.091</td>
   </tr> 
     <tr>
@@ -234,7 +234,7 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
     <td>59.6</td>
     <td>0.192</td>
     <td>55.0</td>
-         <td><b>64.3</b></td>
+         <td>64.3</td>
      <td>0.315</td>
     <td>39.2</td>
     <td>55.0</td>
@@ -274,13 +274,13 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
     <td>yes</td>
     <td>49.4 </td>
     <td>59.0</td>
-    <td><b>0.253</b></td>
+    <td>0.253</td>
     <td>57.0</td>
     <td>62.9</td>
-     <td><b>0.370</b></td>
+     <td>0.370</td>
     <td>41.7</td>
     <td>55.1</td>
-     <td><b>0.136</b></td>
+     <td>0.136</td>
     </tr>
    <tr>
       <td> PlanGen (University of Cambridge, Apple) </td>
@@ -333,7 +333,7 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
     <td>0.104</td>
     <td>52.7</td>
     <td>58.4</td>
-    <td><b>0.255</b></td>
+    <td>0.255</td>
     <td>34.8</td>
     <td>46.7</td>
     <td>-0.046</td>
