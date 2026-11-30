@@ -167,8 +167,8 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
          <td><b>64.2</b></td>
      <td><b>0.396</b></td>
     <td><b>44.8</b></td>
-    <td><b>55.71</b></td>
-     <td><b>0.1836</b></td>
+    <td><b>55.7</b></td>
+     <td><b>0.184</b></td>
   </tr> 
      <tr>
       <td> Diffusion-TT (MIPT, Sber) </td>
