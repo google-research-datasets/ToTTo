@@ -164,7 +164,7 @@ In addition to [BLEU](https://www.aclweb.org/anthology/P02-1040/) and [PARENT](h
     <td><b>59.9</b></td>
     <td><b>0.288</b></td>
     <td><b>59.7</b></td>
-         <td><b>64.2</b></td>
+         <td>64.2</td>
      <td><b>0.396</b></td>
     <td><b>44.8</b></td>
     <td><b>55.7</b></td>
